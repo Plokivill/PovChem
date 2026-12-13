@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "povchem",
+  "version": "${version}",
+  "name": "PovChem",
+  "description": "Periodic table, molecular chemistry, fission and fusion reactors, polytool and pharmacology for 1.21.1.",
+  "authors": ["PovCore Team"],
+  "license": "GPL-3.0",
+  "icon": "assets/povchem/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.povchem.PovChemMod"],
+    "client": ["com.povchem.client.PovChemClient"],
+    "jei_mod_plugin": ["com.povchem.client.jei.PovChemJeiPlugin"]
+  },
+  "mixins": [
+    {
+      "config": "povchem.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

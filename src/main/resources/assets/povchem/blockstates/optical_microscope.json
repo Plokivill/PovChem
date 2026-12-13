@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "povchem:block/optical_microscope"
+                                      },
+                     "facing=east":  {
+                                         "model":  "povchem:block/optical_microscope",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "povchem:block/optical_microscope",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "povchem:block/optical_microscope",
+                                         "y":  270
+                                     }
+                 }
+}

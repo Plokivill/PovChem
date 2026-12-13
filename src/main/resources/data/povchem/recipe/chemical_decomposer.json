@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["III","IAI","IRI"],"key":{"I":{"item":"minecraft:iron_ingot"},"A":{"item":"povchem:atomic_manipulator"},"R":{"item":"minecraft:redstone"}},"result":{"id":"povchem:chemical_decomposer","count":1}}

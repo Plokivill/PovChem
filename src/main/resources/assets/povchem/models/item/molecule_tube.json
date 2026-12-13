@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/generated", "textures": {"layer0": "povchem:item/molecule_pass1", "layer1": "povchem:item/molecule_pass2", "layer2": "povchem:item/filledmolecule"}}

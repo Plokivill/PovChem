@@ -1,0 +1,15 @@
+{
+    "replace":  false,
+    "values":  [
+                   "povchem:uranium_ore",
+                   "povchem:fusion_wall",
+                   "povchem:tungsten_plating",
+                   "povchem:chemical_decomposer",
+                   "povchem:chemical_synthesizer",
+                   "povchem:optical_microscope",
+                   "povchem:leaded_chest",
+                   "povchem:blueprint_projector",
+                   "povchem:fission_core",
+                   "povchem:fusion_core"
+               ]
+}

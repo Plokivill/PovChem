@@ -1,0 +1,15 @@
+﻿.gradle/
+build/
+run/
+out/
+.idea/
+.vscode/
+*.iml
+*.zip
+*.bak
+*.tmp
+AGENTS.md
+opencode.json
+*.ps1
+_*.py
+_*.txt

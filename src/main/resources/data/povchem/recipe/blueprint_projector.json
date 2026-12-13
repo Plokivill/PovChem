@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" I ","GPL"," I "],"key":{"I":{"item":"minecraft:iron_ingot"},"P":{"item":"minecraft:glass_pane"},"L":{"item":"povchem:projector_lens"},"G":{"item":"minecraft:redstone_lamp"}},"result":{"id":"povchem:blueprint_projector","count":1}}

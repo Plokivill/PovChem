@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["ABA"],"key":{"A":{"item":"povchem:concave_lens"},"B":{"item":"povchem:convex_lens"}},"result":{"id":"povchem:projector_lens","count":1}}

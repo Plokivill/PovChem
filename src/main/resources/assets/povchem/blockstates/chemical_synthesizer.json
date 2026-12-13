@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "povchem:block/chemical_synthesizer"
+                                      },
+                     "facing=east":  {
+                                         "model":  "povchem:block/chemical_synthesizer",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "povchem:block/chemical_synthesizer",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "povchem:block/chemical_synthesizer",
+                                         "y":  270
+                                     }
+                 }
+}

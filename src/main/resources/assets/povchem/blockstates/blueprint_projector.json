@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "povchem:block/blueprint_projector"
+                                      },
+                     "facing=east":  {
+                                         "model":  "povchem:block/blueprint_projector",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "povchem:block/blueprint_projector",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "povchem:block/blueprint_projector",
+                                         "y":  270
+                                     }
+                 }
+}
